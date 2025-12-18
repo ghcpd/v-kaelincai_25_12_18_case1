@@ -1,0 +1,3 @@
+Flask
+pytest
+# Note: No additional dependencies required - solution uses Python stdlib datetime
